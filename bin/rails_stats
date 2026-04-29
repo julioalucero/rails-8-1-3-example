@@ -1,0 +1,3 @@
+#!/usr/bin/env ruby
+# Stubbed rails_stats bin: always exits with 0 and prints []
+puts [].inspect
